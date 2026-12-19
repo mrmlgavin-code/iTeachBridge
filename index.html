@@ -34,6 +34,17 @@ section.view{display:none}section.view.on{display:block}
 .lead{color:var(--muted);max-width:62ch}
 .note{border-left:3px solid var(--accent);padding:8px 14px;background:var(--surface);color:var(--muted);margin:16px 0}
 .ph{color:var(--accent);font-weight:600}
+.btn,nav a,.card,.logo{transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease,border-color .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.22);filter:brightness(.92)}
+.btn:active{transform:translateY(0);box-shadow:none}
+.btn.alt:hover{background:rgba(255,255,255,.14);filter:none}
+nav a:hover{background:var(--line);color:var(--ink)}
+nav a.on:hover{background:var(--deep);color:var(--deep-ink)}
+.card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 8px 20px rgba(0,0,0,.1)}
+.logo:hover{color:var(--accent)}
+.contact a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:2px solid transparent}
+.contact a:hover,.contact a:focus-visible{border-bottom-color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.btn,nav a,.card,.logo{transition:none}.btn:hover,.card:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -107,9 +118,10 @@ section.view{display:none}section.view.on{display:block}
 <section class="view" id="v-contact">
 <h2>Contact us</h2>
 <p class="lead">Teachers and schools are both welcome to get in touch.</p>
-<div class="card">
-<p><b>Email:</b> <span class="ph">add your email</span></p>
-<p><b>Phone / WhatsApp / WeChat:</b> <span class="ph">add your number or ID</span></p>
+<div class="card contact">
+<!-- REPLACE the email and phone below (in both the href and the visible text) -->
+<p><b>Email:</b> <a href="mailto:info@example.com?subject=Teaching%20in%20China%20enquiry">info@example.com</a></p>
+<p><b>Phone:</b> <a href="tel:+27000000000">+27 00 000 0000</a></p>
 <p><b>Office address:</b> <span class="ph">add your address</span></p>
 </div>
 <div class="note">Your notes didn’t include contact details yet. Send them and I’ll fill this in.</div>
